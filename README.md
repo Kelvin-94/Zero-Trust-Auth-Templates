@@ -16,7 +16,7 @@
 ## Author
 
 **Kelvin Chipili**
-GitHub: [@YOUR GITHUB USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
+GitHub: [@Kelvin-94](https://github.com/Kelvin-94)
 
 > Feel free to open an issue, fork the repo, or submit a pull request.
 > If this saved you time, a ⭐ is always appreciated!
