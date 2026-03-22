@@ -1,0 +1,17 @@
+{
+  "name": "zero-trust-auth-react",
+  "version": "1.0.0",
+  "description": "Zero-Trust Authentication Context and hooks for React",
+  "main": "zero-trust-auth.jsx",
+  "author": "Kelvin Chipili",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-router-dom": "^6.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.6.5",
+    "jwt-decode": "^4.0.0"
+  }
+}

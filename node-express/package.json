@@ -1,0 +1,17 @@
+{
+  "name": "zero-trust-auth-node",
+  "version": "1.0.0",
+  "description": "Zero-Trust Authentication middleware for Node.js / Express",
+  "main": "zero-trust-auth.js",
+  "author": "Kelvin Chipili",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "jsonwebtoken": "^9.0.2",
+    "speakeasy": "^2.0.0",
+    "uuid": "^9.0.0",
+    "winston": "^3.11.0"
+  }
+}
